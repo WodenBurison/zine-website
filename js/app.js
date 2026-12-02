@@ -146,11 +146,11 @@
 
     const buttons = [];
     if (z.file) buttons.push(dlLink(z.file, "btn", "Download PDF"));
-    if (z.printFile)
+    /*if (z.printFile)
       buttons.push(dlLink(z.printFile, "btn alt", "Print version"));
     (z.extraLinks || []).forEach((l) =>
       buttons.push(`<a class="btn alt" href="${esc(l.url)}" target="_blank" rel="noopener">${EXT_ICON}${esc(l.label)}</a>`)
-    );
+    );*/
 
     const previews = (z.previews || []).length
       ? `<div class="preview"><h3>Inside</h3><div class="preview-strip">${z.previews
